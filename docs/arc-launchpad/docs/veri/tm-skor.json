@@ -1,31 +1,31 @@
 {
- "guncellendi": "2026-11-29T04:13:08.304Z",
+ "guncellendi": "2026-11-29T06:12:23.034Z",
  "tahminSayisi": 2960,
- "sonuclanan": 2680,
+ "sonuclanan": 2720,
  "kurulum": {
   "1:1": {
-   "n": 1340,
-   "brierModel": 0.6725,
-   "brierTaban": 0.6767,
-   "beceri": 0.0061,
-   "n2": 1320,
-   "brierTM2": 0.7067,
+   "n": 1360,
+   "brierModel": 0.6709,
+   "brierTaban": 0.6768,
+   "beceri": 0.0088,
+   "n2": 1340,
+   "brierTM2": 0.7064,
    "ortTahmin": [
     29.7,
     30.2,
     40.1
    ],
    "gercekOran": [
-    26.3,
-    34.6,
-    39.1
+    26,
+    34.4,
+    39.6
    ],
    "guvenilirlik": [
     {
      "aralik": "20-30%",
-     "n": 846,
+     "n": 866,
      "tahmin": 27.9,
-     "gercek": 27
+     "gercek": 26.4
     },
     {
      "aralik": "30-40%",
@@ -36,28 +36,28 @@
    ]
   },
   "2:1": {
-   "n": 1340,
-   "brierModel": 0.5447,
-   "brierTaban": 0.5418,
-   "beceri": -0.0055,
-   "n2": 1320,
-   "brierTM2": 0.5738,
+   "n": 1360,
+   "brierModel": 0.542,
+   "brierTaban": 0.5401,
+   "beceri": -0.0036,
+   "n2": 1340,
+   "brierTM2": 0.5731,
    "ortTahmin": [
     7.7,
     31.7,
     60.6
    ],
    "gercekOran": [
-    6,
-    35.8,
-    58.2
+    5.9,
+    35.6,
+    58.5
    ],
    "guvenilirlik": [
     {
      "aralik": "0-10%",
-     "n": 1174,
+     "n": 1194,
      "tahmin": 7.3,
-     "gercek": 6.3
+     "gercek": 6.2
     },
     {
      "aralik": "10-20%",
