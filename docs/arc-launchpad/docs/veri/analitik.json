@@ -1,5 +1,5 @@
 {
- "olusturuldu": "2026-11-29T23:27:53.289Z",
+ "olusturuldu": "2026-11-30T05:27:53.299Z",
  "kaynak": "zincir — scripts/analitik-ozet.js",
  "zincirler": [
   {
@@ -7,7 +7,7 @@
    "etiket": "Arc",
    "para": "USDC",
    "ondalik": 6,
-   "okunanBlok": 33831625,
+   "okunanBlok": 33874287,
    "launch": 0,
    "islem": 0,
    "hacim": "0",
@@ -78,7 +78,7 @@
    "etiket": "Arbitrum",
    "para": "USDC",
    "ondalik": 6,
-   "okunanBlok": 528690634,
+   "okunanBlok": 528760653,
    "launch": 0,
    "islem": 0,
    "hacim": "0",
@@ -101,7 +101,7 @@
    "etiket": "Ethereum",
    "para": "USDC",
    "ondalik": 6,
-   "okunanBlok": 26524387,
+   "okunanBlok": 26526058,
    "launch": 0,
    "islem": 0,
    "hacim": "0",
@@ -124,7 +124,7 @@
    "etiket": "BNB Chain",
    "para": "USDC",
    "ondalik": 6,
-   "okunanBlok": 136515505,
+   "okunanBlok": 136560190,
    "launch": 0,
    "islem": 0,
    "hacim": "0",
@@ -163,7 +163,8 @@
     "snipe": "0",
     "kalkan": "0"
    },
-   "tokenler": []
+   "tokenler": [],
+   "bayat": true
   },
   {
    "ad": "monad",
@@ -186,14 +187,15 @@
     "snipe": "0",
     "kalkan": "0"
    },
-   "tokenler": []
+   "tokenler": [],
+   "bayat": true
   },
   {
    "ad": "hyperevm",
    "etiket": "HyperEVM",
    "para": "USDC",
    "ondalik": 6,
-   "okunanBlok": 52603288,
+   "okunanBlok": 52623430,
    "launch": 0,
    "islem": 0,
    "hacim": "0",
