@@ -60,7 +60,66 @@ const STIL = `
 .ht-bos{padding:24px 16px;color:var(--yazi-3);font-size:14px;text-align:center}
 .ht-alt{font-size:12px;color:var(--yazi-3);line-height:1.5}
 @media (max-width:520px){.ht-al{display:none}.ht-satir{gap:10px;padding:11px 12px}}
+.hh{display:flex;flex-direction:column;gap:10px;background:var(--yuzey-1);border:1px solid var(--cizgi);border-radius:16px;padding:14px}
+.hh-bas{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.hh-bas h2{margin:0;font-size:20px;letter-spacing:.06em}
+.hh-bas small{color:var(--yazi-3);font-size:12.5px;line-height:1.4;flex:1;min-width:200px}
+.hh-cip{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.hh-cip::-webkit-scrollbar{display:none}
+.hh-cip button{flex:none;display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 11px 0 7px;border-radius:999px;border:1px solid var(--cizgi-guclu);background:none;color:var(--yazi-2);font:500 13px var(--yazi-tipi);cursor:pointer}
+.hh-cip button[aria-pressed=true]{border-color:var(--marka);background:rgba(124,92,255,.15);color:var(--yazi-1)}
+.hh-cip button b{font-weight:600;color:var(--yazi-3);font-size:12px}
+.hh-l{display:flex;flex-direction:column;border:1px solid var(--cizgi);border-radius:12px;overflow:hidden}
+.hh-s{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 12px;border-bottom:1px solid var(--cizgi);text-decoration:none;color:inherit}
+.hh-s:last-child{border-bottom:0}.hh-s:hover{background:var(--yuzey-2)}
+.hh-lk{position:relative;width:44px;height:44px}.hh-lk .ht-logo{width:44px;height:44px}
+.hh-zl{position:absolute;right:-3px;bottom:-3px;width:19px;height:19px;border-radius:50%;border:2px solid var(--yuzey-1);background:var(--yuzey-2);object-fit:cover}
+.hh-z{display:inline-flex;align-items:center;gap:5px;flex:none;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 8px 1px 3px;border:1px solid;color:var(--yazi-1)}
+.hh-z img,.hh-zi{display:inline-block;width:14px;height:14px;border-radius:50%;object-fit:cover;flex:none}
+.hh-rz{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}
+.hh-rz span{font-size:11px;font-weight:600;border-radius:999px;padding:1px 7px;background:var(--yuzey-2);color:var(--yazi-3)}
+.hh-rz .ok{background:rgba(46,213,140,.14);color:var(--alis)}.hh-rz .warn{background:rgba(245,194,107,.15);color:#f5c26b}
+.hh-lnk{display:inline-flex;gap:6px;margin-top:5px}
+.hh-lnk a{font-size:12px;font-weight:600;color:var(--yazi-2);text-decoration:none;border:1px solid var(--cizgi-guclu);border-radius:999px;padding:2px 9px}.hh-lnk a:hover{color:var(--yazi-1);border-color:var(--marka)}
+.hh-daha{align-self:center;background:none;border:1px solid var(--cizgi-guclu);color:var(--yazi-2);border-radius:999px;height:32px;padding:0 14px;font:600 13px var(--yazi-tipi);cursor:pointer}
+@media (max-width:520px){.hh{padding:12px 10px}.hh-s{gap:10px;padding:10px}.hh-sag .ht-al{display:none}}
 `;
+/* 30 Nov 2026 (owner): HOT - our pick above the list (scripts/hot-secim.js -> veri/hot-secim.json, every 15 min).
+   Chain colours = docs/js/takas-varlik.js RENK; chain icons are DexScreener's, copied into veri/hot-logo/ */
+const HOT_ZINCIR = [["solana", "Solana"], ["robinhood", "Robinhood"], ["base", "Base"], ["elysium", "Elysium"], ["bsc", "BNB"]];
+const HOT_RENK = { base: "#0052ff", bsc: "#f0b90b", robinhood: "#ccff00", elysium: "#c6f86b", solana: "#14f195" };
+function hotBolum(satirYap) {
+  const bolum = el("section", { sinif: "hh", attr: { "aria-labelledby": "hh-baslik" } });
+  const alt = el("small", { yazi: "Loading our pick…" });
+  const cip = el("div", { sinif: "hh-cip" }), liste = el("div", { sinif: "hh-l" });
+  const daha = el("button", { sinif: "hh-daha", attr: { type: "button" } }); daha.hidden = true;
+  bolum.append(el("div", { sinif: "hh-bas" }, [el("h2", { attr: { id: "hh-baslik" }, yazi: "HOT" }), alt]), cip, liste, daha);
+  let veri = null, hz = "", hepsi = false;
+  const zl = (z, sinif) => veri && veri.zincirLogo && veri.zincirLogo[z] ? el("img", { sinif, attr: { src: veri.zincirLogo[z], alt: "", loading: "lazy" } }) : el("span", { sinif, attr: { style: "background:" + (HOT_RENK[z] || "#7c5cff") } });
+  const zad = (z) => (HOT_ZINCIR.find((x) => x[0] === z) || [z, z])[1];
+  function ciz() {
+    if (!veri) return;
+    const tum = veri.tokenler || [];
+    cip.replaceChildren(...[["", "All"], ...HOT_ZINCIR].map(([k, ad]) => {
+      const n = k ? tum.filter((t) => t.z === k).length : tum.length;
+      return el("button", { attr: { type: "button", "aria-pressed": String(hz === k), "aria-label": ad + ", " + n + " tokens" }, on: { click: () => { hz = k; hepsi = false; ciz(); } } },
+        [k ? zl(k, "hh-zi") : "", ad, el("b", { yazi: String(n) })]);
+    }));
+    const l = hz ? tum.filter((t) => t.z === hz) : tum;
+    if (!l.length) { liste.replaceChildren(el("div", { sinif: "ht-bos", yazi: "No token meets the HOT rules " + (hz ? "on " + zad(hz) + " " : "") + "right now. Checked every 15 minutes." })); daha.hidden = true; return; }
+    liste.replaceChildren(...l.slice(0, hepsi ? 80 : 8).map((t) => satirYap(t, zl, zad)));
+    daha.hidden = l.length <= 8; daha.textContent = hepsi ? "Show fewer" : "Show all " + l.length;
+  }
+  daha.addEventListener("click", () => { hepsi = !hepsi; ciz(); });
+  (async () => {
+    try {
+      veri = await fetch("veri/hot-secim.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json());
+      const dk = Math.max(0, Math.round((Date.now() - Date.parse(veri.guncel)) / 60000));
+      alt.textContent = "Our pick: tokens 1–7 days old with a full profile (logo, description, X account, website) that passed our checks. Updated " + (dk < 60 ? dk + " min" : Math.round(dk / 60) + " h") + " ago.";
+      alt.title = veri.kurallar || "";
+      ciz();
+    } catch (e) { alt.textContent = "Our pick could not be loaded. Try again in a minute."; liste.replaceChildren(); daha.hidden = true; }
+  })();
+  return bolum;
+}
 const kisa = (x) => !(x > 0) ? "—" : "$" + (x >= 1e9 ? (x / 1e9).toFixed(2) + "B" : x >= 1e6 ? (x / 1e6).toFixed(2) + "M" : x >= 1e3 ? (x / 1e3).toFixed(0) + "K" : x.toFixed(0));
 const yasYaz = (h) => h < 1 ? "<1h" : h < 48 ? h + "h" : Math.round(h / 24) + "d";
 
@@ -144,6 +203,30 @@ export async function ciz() {
       el("span", { sinif: "ht-sag" }, [el("span", { sinif: "ht-fiyat" }, [el("b", { yazi: fiyatYaz(Number(t.fiyat)) }),
         el("span", { sinif: d > 0 ? "ht-art" : d < 0 ? "ht-eks" : "", yazi: d == null ? "—" : (d > 0 ? "+" : "") + d.toFixed(1) + "%" })]), al, yildiz])]);
   };
+  /* HOT row: chain icon on the logo + a chain pill, age, market, X / website links, check badges */
+  const hotSatir = (t, zl, zad) => {
+    const kisaAd = String(t.sembol || "?").slice(0, 3);
+    const logo = t.logo ? el("img", { sinif: "ht-logo", attr: { src: t.logo, alt: "", loading: "lazy" } }) : el("span", { sinif: "ht-logo", yazi: kisaAd });
+    if (t.logo) logo.addEventListener("error", () => logo.replaceWith(el("span", { sinif: "ht-logo", yazi: kisaAd })));
+    const renk = HOT_RENK[t.z] || "#7c5cff";
+    const kAd = { guvenlik: "Safety", profil: "Profile", wash: "No wash", derinlik: "Liquidity", denge: "Buys ≥ sells", genislik: "Many wallets" };
+    const rozetler = Object.entries(t.kontrol || {}).filter(([, v]) => v && v.s !== "na").map(([k, v]) => el("span", { sinif: v.s === "ok" ? "ok" : v.s === "warn" ? "warn" : "", attr: { title: v.not || "" }, yazi: (v.s === "ok" ? "✓ " : v.s === "warn" ? "⚠ " : "✕ ") + (kAd[k] || k) }));
+    if (t.kontrol && t.kontrol.guvenlik && t.kontrol.guvenlik.s === "na") rozetler.unshift(el("span", { attr: { title: t.kontrol.guvenlik.not || "" }, yazi: "? unchecked" }));
+    const dis = (href, yazi, ad) => el("a", { attr: { href, target: "_blank", rel: "noopener nofollow", "aria-label": ad }, yazi, on: { click: (e) => e.stopPropagation() } });
+    const d = t.d24;
+    const al = el("button", { sinif: "ht-al", attr: { type: "button" }, yazi: "Buy", on: { click: (e) => { e.preventDefault(); e.stopPropagation(); location.hash = "#/terminal?z=" + t.z + "&a=" + t.a + "&yon=al"; } } });
+    return el("a", { sinif: "hh-s", attr: { href: "#/terminal?z=" + t.z + "&a=" + t.a, title: t.aciklama || "" } }, [
+      el("span", { sinif: "hh-lk" }, [logo, zl(t.z, "hh-zl")]),
+      el("span", { sinif: "ht-ad" }, [
+        el("b", {}, [el("span", { attr: { style: "overflow:hidden;text-overflow:ellipsis" }, yazi: t.sembol }),
+          el("span", { sinif: "hh-z", attr: { style: "border-color:" + renk + ";background:" + renk + "22" } }, [zl(t.z, "hh-zi"), zad(t.z)])]),
+        el("small", { yazi: yasYaz(Math.round(t.yasSaat)) + " old · MC " + kisa(t.mcap) + " · Liq " + kisa(t.likidite) + " · Vol " + kisa(t.hacim) }),
+        el("span", { sinif: "hh-lnk" }, [t.x ? dis(t.x, "𝕏 account", "X account of " + t.sembol) : "", t.web ? dis(t.web, "Website ↗", "Website of " + t.sembol) : ""]),
+        el("span", { sinif: "hh-rz" }, rozetler)]),
+      el("span", { sinif: "ht-sag hh-sag" }, [el("span", { sinif: "ht-fiyat" }, [el("b", { yazi: fiyatYaz(Number(t.fiyat)) }),
+        el("span", { sinif: d > 0 ? "ht-art" : d < 0 ? "ht-eks" : "", yazi: d == null ? "—" : (d > 0 ? "+" : "") + Number(d).toFixed(1) + "%" })]), al])]);
+  };
+  kok.insertBefore(hotBolum(hotSatir), sekmeBar);
   function ciz_() {
     sekmeBar.replaceChildren(...SEKME.map(([k, ad]) => el("button", { attr: { type: "button", role: "tab", "aria-selected": String(sekme === k) }, yazi: ad, on: { click: () => { sekme = k; ciz_(); } } })));
     cipBar.replaceChildren(...ZINCIR.map(([k, ad]) => el("button", { attr: { type: "button", "aria-pressed": String(zincir === k) }, yazi: ad, on: { click: () => { zincir = k; ciz_(); } } })));
