@@ -600,7 +600,7 @@ function cuzdanSec() {
     el("ul", { sinif: "cuzdan-guven" }, [
       el("li", { yazi: "Connecting is free. Nothing moves until you approve something in your wallet." }),
       el("li", { yazi: "We never ask for a seed phrase or a private key." }),
-      el("li", { yazi: "Private by design: no accounts, no cookies, no analytics. We store nothing about you." })]),
+      el("li", { yazi: "Private by design: no accounts, no cookies. We count anonymous page visits and time on page as daily totals — no IP address, no identifier, nothing about you." })]),
     el("button", { sinif: "dugme dugme--sade", attr: { type: "button" }, yazi: "Disconnect and forget this device",
       on: { click: async () => { await cuzdan.unut(); durum.textContent = "Disconnected. Nothing about you is stored in this browser now."; } } }),
     el("p", { sinif: "cuzdan-kutu__guven", attr: { style: "opacity:.7" }, yazi: "WalletConnect: Portions © 2025 Reown, Inc. All Rights Reserved." }),

@@ -77,7 +77,7 @@ export async function ciz() {
   const dm = (sinif = "dugme dugme--marka") => el("a", { sinif, attr: { href: X_URL, target: "_blank", rel: "noopener noreferrer" }, yazi: "DM @ArcPulseApp on X ↗" });
 
   kap.append(sayfaUst("Advertise", "Clearly labelled Sponsored slots, sold as flat-fee time slots", [dm()]));
-  kap.append(not("ARC PULSE is new, so these are trial prices for short tests. We do not track visitors: there are no impression or click counts, no cookies and no pixels. Slots are sold by time, and you get dated screenshots of your placement on desktop and on a phone.", "bilgi"));
+  kap.append(not("ARC PULSE is new, so these are trial prices for short tests. We do not track visitors: no cookies, no pixels, and no per-person impression or click counts. We do count anonymous page visits as daily totals per page, so we can tell you how many visits a page had while your slot ran. Slots are sold by time, and you get dated screenshots of your placement on desktop and on a phone.", "bilgi"));
 
   kap.append(panel("Formats and trial prices", el("div", { sinif: "adv-izgara" }, URUNLER.map((u) => el("div", { sinif: "adv-kart" }, [
     onizleme(u.on),

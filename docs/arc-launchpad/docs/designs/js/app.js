@@ -26,7 +26,8 @@
  * The main app's own Designs links (#/designs/...) are understood too, and
  * any other route (a token's trade page, Create) opens in the main app.
  *
- * No backend, no analytics, nothing about the visitor stored. Public pages
+ * No backend, no third-party analytics, nothing about the visitor stored (../js/sayac.js
+ * counts only anonymous daily page visits and time on page). Public pages
  * need no wallet; one is asked for only when the visitor acts.
  * =========================================================================== */
 

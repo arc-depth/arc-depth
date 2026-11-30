@@ -135,8 +135,8 @@ export async function ciz() {
   kap.append(panel("8 — Privacy", [
     el("div", { sinif: "ikincil" }, [
       el("p", { attr: { style: "margin-bottom:10px" } }, ["Full texts: ", el("a", { attr: { href: "privacy.html" }, yazi: "Privacy" }), " · ", el("a", { attr: { href: "terms.html" }, yazi: "Terms of Use" }), " · ", el("a", { attr: { href: "risk.html" }, yazi: "Risk disclosure" }), "."]),
-      el("p", { yazi: "No accounts, no cookies, no analytics, no trackers, and no server of ours. This page is static files; " +
-        "it keeps nothing about you anywhere, and we cannot see who visits or who connects a wallet." }),
+      el("p", { yazi: "No accounts, no cookies, no trackers. We count anonymous page visits and time on page as daily totals " +
+        "(a small Cloudflare Worker) — no IP address, no identifier, nothing about you. We cannot see who visits or who connects a wallet." }),
       el("p", { attr: { style: "margin-top:10px" }, yazi: "What is public by nature: blockchain transactions. Any address that trades, " +
         "launches or redeems is visible on-chain to everyone, as on every public blockchain. We add nothing to that." }),
       el("p", { attr: { style: "margin-top:10px" }, yazi: "Who your browser talks to, and when (the page's security policy refuses anything else):" }),
@@ -147,6 +147,7 @@ export async function ciz() {
       ["Circle (iris-api)", "fees and attestations of USDC transfers", "the transfer, not you"],
       ["DexScreener", "token prices", "no user data"],
       ["WalletConnect relay (Reown)", "only if you choose WalletConnect", "end-to-end encrypted messages; telemetry and analytics are switched off"],
+      ["Visit counter (Cloudflare Worker)", "when a page opens, and when you leave it", "the page path and seconds on page; it sees your IP like any host but keeps only daily totals per page"],
       ["GitHub Pages", "serving these files", "standard web-server logs kept by GitHub; we have no access to them"],
     ]),
     el("div", { sinif: "ikincil", attr: { style: "margin-top:10px" }, yazi:
