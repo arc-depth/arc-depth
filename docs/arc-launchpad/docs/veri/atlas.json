@@ -1,7 +1,7 @@
 {
- "zaman": "2026-12-09T01:28:20.428Z",
+ "zaman": "2026-12-09T03:28:17.471Z",
  "pencereSaniye": 900,
- "sure_ms": 12303,
+ "sure_ms": 9718,
  "dugumler": [
   {
    "id": "z:arc",
@@ -9,11 +9,11 @@
    "tur": "evm",
    "eid": 30417,
    "cctp": 26,
-   "blok": 35379332,
+   "blok": 35393592,
    "blokSuresi": 0.505,
-   "gazGwei": 21.6002,
-   "usdcArz": 1845854175.738189,
-   "yeniHavuz": 3,
+   "gazGwei": 25,
+   "usdcArz": 1851211444.201392,
+   "yeniHavuz": 5,
    "hatalar": [],
    "bizim": true
   },
@@ -23,11 +23,11 @@
    "tur": "evm",
    "eid": 30416,
    "cctp": null,
-   "blok": 133517664,
-   "blokSuresi": 0.1,
+   "blok": 133585632,
+   "blokSuresi": 0.103,
    "gazGwei": 0.02,
    "usdcArz": null,
-   "yeniHavuz": 20,
+   "yeniHavuz": 18,
    "hatalar": [],
    "bizim": true
   },
@@ -37,11 +37,11 @@
    "tur": "evm",
    "eid": 30184,
    "cctp": 6,
-   "blok": 67946564,
+   "blok": 67982562,
    "blokSuresi": 0.2,
    "gazGwei": 0.006,
-   "usdcArz": 4106929946.384949,
-   "yeniHavuz": 35,
+   "usdcArz": 4086878790.399237,
+   "yeniHavuz": 11,
    "hatalar": [],
    "bizim": true
   },
@@ -51,11 +51,11 @@
    "tur": "evm",
    "eid": 30110,
    "cctp": 3,
-   "blok": 531583623,
-   "blokSuresi": 0.3,
-   "gazGwei": 0.02,
-   "usdcArz": 2202022650.869924,
-   "yeniHavuz": 0,
+   "blok": 531608265,
+   "blokSuresi": 0.269,
+   "gazGwei": 0.0201,
+   "usdcArz": 2203507974.905338,
+   "yeniHavuz": 3,
    "hatalar": [],
    "bizim": true
   },
@@ -65,11 +65,11 @@
    "tur": "evm",
    "eid": 30101,
    "cctp": 0,
-   "blok": 26589347,
-   "blokSuresi": 12.036,
-   "gazGwei": 0.3403,
-   "usdcArz": 45805628614.72337,
-   "yeniHavuz": 3,
+   "blok": 26589943,
+   "blokSuresi": 12.072,
+   "gazGwei": 0.1029,
+   "usdcArz": 45813192985.25745,
+   "yeniHavuz": 13,
    "hatalar": [],
    "bizim": true
   },
@@ -79,11 +79,11 @@
    "tur": "evm",
    "eid": 30102,
    "cctp": null,
-   "blok": 138250645,
+   "blok": 138266635,
    "blokSuresi": 0.45,
    "gazGwei": 0.05,
    "usdcArz": null,
-   "yeniHavuz": 4,
+   "yeniHavuz": 3,
    "hatalar": [],
    "bizim": true
   },
@@ -93,10 +93,10 @@
    "tur": "evm",
    "eid": 30106,
    "cctp": 1,
-   "blok": 102617380,
-   "blokSuresi": 1.01,
+   "blok": 102624644,
+   "blokSuresi": 1.036,
    "gazGwei": 7.5,
-   "usdcArz": 298004341.752387,
+   "usdcArz": 299134949.142417,
    "yeniHavuz": 0,
    "hatalar": [],
    "bizim": true
@@ -107,10 +107,10 @@
    "tur": "evm",
    "eid": 30390,
    "cctp": 15,
-   "blok": 129164042,
+   "blok": 129187907,
    "blokSuresi": 0.302,
    "gazGwei": 102,
-   "usdcArz": 175738993.246279,
+   "usdcArz": 175950337.434186,
    "yeniHavuz": 0,
    "hatalar": [],
    "bizim": true
@@ -121,10 +121,10 @@
    "tur": "evm",
    "eid": 30367,
    "cctp": 19,
-   "blok": 53397941,
+   "blok": 53405260,
    "blokSuresi": 0.983,
-   "gazGwei": 0.1191,
-   "usdcArz": 5582658794.476294,
+   "gazGwei": 0.2078,
+   "usdcArz": 5582617902.815695,
    "yeniHavuz": 0,
    "hatalar": [
     "v4: server response 400 Bad Request"
@@ -137,7 +137,7 @@
    "tur": "SVM (Rust)",
    "eid": 30168,
    "cctp": 5,
-   "blok": 479210855,
+   "blok": 479244563,
    "hatalar": [],
    "bizim": true
   },
@@ -147,7 +147,7 @@
    "tur": "Move (Aptos)",
    "eid": 30108,
    "cctp": 9,
-   "blok": 8427339206,
+   "blok": 8428492059,
    "hatalar": [],
    "bizim": true
   },
@@ -164,6 +164,12 @@
    "bizim": true
   },
   {
+   "id": "cctp:2",
+   "ad": "OP Mainnet",
+   "tur": "dis",
+   "cctp": 2
+  },
+  {
    "id": "cctp:7",
    "ad": "Polygon PoS",
    "tur": "dis",
@@ -176,16 +182,16 @@
    "cctp": 27
   },
   {
-   "id": "cctp:37",
-   "ad": "CCTP domain 37",
+   "id": "cctp:29",
+   "ad": "CCTP domain 29",
    "tur": "dis",
-   "cctp": 37
+   "cctp": 29
   },
   {
-   "id": "cctp:2",
-   "ad": "OP Mainnet",
+   "id": "cctp:31",
+   "ad": "CCTP domain 31",
    "tur": "dis",
-   "cctp": 2
+   "cctp": 31
   },
   {
    "id": "lz:30181",
@@ -194,52 +200,16 @@
    "eid": 30181
   },
   {
-   "id": "lz:30312",
-   "ad": "ape",
-   "tur": "dis",
-   "eid": 30312
-  },
-  {
-   "id": "lz:30401",
-   "ad": "rise",
-   "tur": "dis",
-   "eid": 30401
-  },
-  {
    "id": "lz:33002",
    "ad": "LayerZero eid 33002",
    "tur": "dis",
    "eid": 33002
   },
   {
-   "id": "cctp:29",
-   "ad": "CCTP domain 29",
+   "id": "lz:30183",
+   "ad": "Linea",
    "tur": "dis",
-   "cctp": 29
-  },
-  {
-   "id": "lz:30111",
-   "ad": "Optimism",
-   "tur": "dis",
-   "eid": 30111
-  },
-  {
-   "id": "lz:30420",
-   "ad": "Tron",
-   "tur": "dis",
-   "eid": 30420
-  },
-  {
-   "id": "cctp:25",
-   "ad": "CCTP domain 25",
-   "tur": "dis",
-   "cctp": 25
-  },
-  {
-   "id": "lz:30465",
-   "ad": "anubis",
-   "tur": "dis",
-   "eid": 30465
+   "eid": 30183
   },
   {
    "id": "lz:30213",
@@ -248,10 +218,40 @@
    "eid": 30213
   },
   {
-   "id": "lz:30274",
-   "ad": "xlayer",
+   "id": "lz:30362",
+   "ad": "bera",
    "tur": "dis",
-   "eid": 30274
+   "eid": 30362
+  },
+  {
+   "id": "lz:30401",
+   "ad": "rise",
+   "tur": "dis",
+   "eid": 30401
+  },
+  {
+   "id": "lz:30420",
+   "ad": "Tron",
+   "tur": "dis",
+   "eid": 30420
+  },
+  {
+   "id": "lz:30302",
+   "ad": "peaq",
+   "tur": "dis",
+   "eid": 30302
+  },
+  {
+   "id": "lz:30340",
+   "ad": "soneium",
+   "tur": "dis",
+   "eid": 30340
+  },
+  {
+   "id": "lz:30465",
+   "ad": "anubis",
+   "tur": "dis",
+   "eid": 30465
   }
  ],
  "kenarlar": [
@@ -260,134 +260,107 @@
    "hedef": "z:ethereum",
    "tur": "cctp",
    "adet": 1,
-   "miktar": 3299
+   "miktar": 1325.79
   },
   {
    "kaynak": "z:arc",
-   "hedef": "z:arbitrum",
-   "tur": "cctp",
-   "adet": 3,
-   "miktar": 4621.3
-  },
-  {
-   "kaynak": "z:arc",
-   "hedef": "z:solana",
+   "hedef": "cctp:2",
    "tur": "cctp",
    "adet": 1,
-   "miktar": 20.39
+   "miktar": 125
   },
   {
    "kaynak": "z:arc",
-   "hedef": "z:base",
-   "tur": "cctp",
-   "adet": 3,
-   "miktar": 177.98
-  },
-  {
-   "kaynak": "z:arc",
-   "hedef": "cctp:7",
-   "tur": "cctp",
-   "adet": 2,
-   "miktar": 25.41
-  },
-  {
-   "kaynak": "z:arc",
-   "hedef": "cctp:27",
+   "hedef": "z:hyperevm",
    "tur": "cctp",
    "adet": 1,
-   "miktar": 28.86
+   "miktar": 5120
   },
   {
-   "kaynak": "z:arc",
-   "hedef": "cctp:37",
-   "tur": "cctp",
-   "adet": 1,
-   "miktar": 4077
+   "kaynak": "z:robinhood",
+   "hedef": "z:hyperevm",
+   "tur": "lz",
+   "adet": 4
   },
   {
    "kaynak": "z:base",
    "hedef": "z:ethereum",
    "tur": "cctp",
-   "adet": 3,
-   "miktar": 869.88
+   "adet": 1,
+   "miktar": 4563.18
+  },
+  {
+   "kaynak": "z:base",
+   "hedef": "z:avalanche",
+   "tur": "cctp",
+   "adet": 2,
+   "miktar": 154.1
   },
   {
    "kaynak": "z:base",
    "hedef": "cctp:2",
    "tur": "cctp",
    "adet": 1,
-   "miktar": 9.76
+   "miktar": 2100
   },
   {
    "kaynak": "z:base",
    "hedef": "z:arbitrum",
    "tur": "cctp",
-   "adet": 2,
-   "miktar": 212.45
+   "adet": 1,
+   "miktar": 2
   },
   {
    "kaynak": "z:base",
    "hedef": "z:solana",
    "tur": "cctp",
-   "adet": 3,
-   "miktar": 258.66
+   "adet": 2,
+   "miktar": 100198.25
   },
   {
    "kaynak": "z:base",
    "hedef": "cctp:7",
    "tur": "cctp",
-   "adet": 2,
-   "miktar": 41.56
+   "adet": 1,
+   "miktar": 9.97
   },
   {
    "kaynak": "z:base",
    "hedef": "z:sui",
    "tur": "cctp",
    "adet": 1,
-   "miktar": 11.41
-  },
-  {
-   "kaynak": "z:base",
-   "hedef": "z:hyperevm",
-   "tur": "cctp",
-   "adet": 1,
-   "miktar": 225.41
-  },
-  {
-   "kaynak": "z:base",
-   "hedef": "z:arc",
-   "tur": "cctp",
-   "adet": 6,
-   "miktar": 927.61
+   "miktar": 0.51
   },
   {
    "kaynak": "z:base",
    "hedef": "cctp:27",
    "tur": "cctp",
-   "adet": 6,
-   "miktar": 3089.64
+   "adet": 3,
+   "miktar": 115.81
+  },
+  {
+   "kaynak": "z:base",
+   "hedef": "cctp:29",
+   "tur": "cctp",
+   "adet": 1,
+   "miktar": 250
+  },
+  {
+   "kaynak": "z:base",
+   "hedef": "cctp:31",
+   "tur": "cctp",
+   "adet": 1,
+   "miktar": 9.38
+  },
+  {
+   "kaynak": "z:base",
+   "hedef": "z:ethereum",
+   "tur": "lz",
+   "adet": 1
   },
   {
    "kaynak": "z:base",
    "hedef": "lz:30181",
-   "tur": "lz",
-   "adet": 2
-  },
-  {
-   "kaynak": "z:base",
-   "hedef": "lz:30312",
-   "tur": "lz",
-   "adet": 1
-  },
-  {
-   "kaynak": "z:base",
-   "hedef": "lz:30401",
-   "tur": "lz",
-   "adet": 1
-  },
-  {
-   "kaynak": "z:base",
-   "hedef": "z:robinhood",
    "tur": "lz",
    "adet": 1
   },
@@ -395,91 +368,70 @@
    "kaynak": "z:base",
    "hedef": "lz:33002",
    "tur": "lz",
-   "adet": 4
+   "adet": 2
   },
   {
    "kaynak": "z:arbitrum",
    "hedef": "z:ethereum",
    "tur": "cctp",
-   "adet": 6,
-   "miktar": 832.34
+   "adet": 8,
+   "miktar": 65982.37
   },
   {
    "kaynak": "z:arbitrum",
    "hedef": "z:solana",
    "tur": "cctp",
    "adet": 1,
-   "miktar": 39.66
+   "miktar": 582
   },
   {
    "kaynak": "z:arbitrum",
    "hedef": "z:base",
    "tur": "cctp",
    "adet": 3,
-   "miktar": 452.37
-  },
-  {
-   "kaynak": "z:arbitrum",
-   "hedef": "cctp:7",
-   "tur": "cctp",
-   "adet": 1,
-   "miktar": 1659.08
+   "miktar": 245.48
   },
   {
    "kaynak": "z:arbitrum",
    "hedef": "z:hyperevm",
    "tur": "cctp",
-   "adet": 37,
-   "miktar": 739537.93
+   "adet": 32,
+   "miktar": 337018.04
   },
   {
    "kaynak": "z:arbitrum",
    "hedef": "z:arc",
    "tur": "cctp",
-   "adet": 3,
-   "miktar": 9347.07
-  },
-  {
-   "kaynak": "z:arbitrum",
-   "hedef": "cctp:27",
-   "tur": "cctp",
    "adet": 1,
-   "miktar": 26.52
-  },
-  {
-   "kaynak": "z:arbitrum",
-   "hedef": "cctp:29",
-   "tur": "cctp",
-   "adet": 1,
-   "miktar": 950
+   "miktar": 1145.55
   },
   {
    "kaynak": "z:arbitrum",
    "hedef": "z:ethereum",
    "tur": "lz",
-   "adet": 5
+   "adet": 2
   },
   {
    "kaynak": "z:arbitrum",
-   "hedef": "lz:30111",
+   "hedef": "lz:30183",
    "tur": "lz",
    "adet": 1
   },
   {
    "kaynak": "z:arbitrum",
-   "hedef": "z:solana",
+   "hedef": "lz:30213",
+   "tur": "lz",
+   "adet": 1
+  },
+  {
+   "kaynak": "z:arbitrum",
+   "hedef": "lz:30362",
    "tur": "lz",
    "adet": 1
   },
   {
    "kaynak": "z:arbitrum",
    "hedef": "lz:30401",
-   "tur": "lz",
-   "adet": 1
-  },
-  {
-   "kaynak": "z:arbitrum",
-   "hedef": "z:robinhood",
    "tur": "lz",
    "adet": 1
   },
@@ -491,88 +443,42 @@
   },
   {
    "kaynak": "z:ethereum",
-   "hedef": "z:avalanche",
+   "hedef": "z:arbitrum",
    "tur": "cctp",
    "adet": 1,
-   "miktar": 34.28
-  },
-  {
-   "kaynak": "z:ethereum",
-   "hedef": "cctp:2",
-   "tur": "cctp",
-   "adet": 2,
-   "miktar": 635474.7
+   "miktar": 126797.68
   },
   {
    "kaynak": "z:ethereum",
    "hedef": "z:solana",
    "tur": "cctp",
-   "adet": 2,
-   "miktar": 250420.05
+   "adet": 5,
+   "miktar": 7956.8
   },
   {
    "kaynak": "z:ethereum",
    "hedef": "z:base",
    "tur": "cctp",
-   "adet": 2,
-   "miktar": 60.63
+   "adet": 5,
+   "miktar": 13217.74
   },
   {
    "kaynak": "z:ethereum",
    "hedef": "cctp:7",
    "tur": "cctp",
-   "adet": 3,
-   "miktar": 299084.35
+   "adet": 5,
+   "miktar": 911994.43
   },
   {
    "kaynak": "z:ethereum",
-   "hedef": "z:sui",
+   "hedef": "z:monad",
    "tur": "cctp",
    "adet": 1,
-   "miktar": 2.77
+   "miktar": 153419.43
   },
   {
    "kaynak": "z:ethereum",
-   "hedef": "z:hyperevm",
-   "tur": "cctp",
-   "adet": 2,
-   "miktar": 2002.67
-  },
-  {
-   "kaynak": "z:ethereum",
-   "hedef": "cctp:25",
-   "tur": "cctp",
-   "adet": 1,
-   "miktar": 3299
-  },
-  {
-   "kaynak": "z:ethereum",
-   "hedef": "cctp:37",
-   "tur": "cctp",
-   "adet": 1,
-   "miktar": 34326.6
-  },
-  {
-   "kaynak": "z:ethereum",
-   "hedef": "z:bsc",
-   "tur": "lz",
-   "adet": 2
-  },
-  {
-   "kaynak": "z:ethereum",
-   "hedef": "z:avalanche",
-   "tur": "lz",
-   "adet": 1
-  },
-  {
-   "kaynak": "z:ethereum",
-   "hedef": "z:solana",
-   "tur": "lz",
-   "adet": 1
-  },
-  {
-   "kaynak": "z:ethereum",
-   "hedef": "lz:30181",
+   "hedef": "z:arbitrum",
    "tur": "lz",
    "adet": 1
   },
@@ -584,7 +490,19 @@
   },
   {
    "kaynak": "z:ethereum",
-   "hedef": "z:robinhood",
+   "hedef": "lz:30302",
+   "tur": "lz",
+   "adet": 1
+  },
+  {
+   "kaynak": "z:ethereum",
+   "hedef": "lz:30340",
+   "tur": "lz",
+   "adet": 1
+  },
+  {
+   "kaynak": "z:ethereum",
+   "hedef": "lz:30362",
    "tur": "lz",
    "adet": 1
   },
@@ -598,44 +516,57 @@
    "kaynak": "z:ethereum",
    "hedef": "lz:30465",
    "tur": "lz",
-   "adet": 1
+   "adet": 2
+  },
+  {
+   "kaynak": "z:bsc",
+   "hedef": "z:solana",
+   "tur": "lz",
+   "adet": 14
   },
   {
    "kaynak": "z:bsc",
    "hedef": "lz:30213",
    "tur": "lz",
-   "adet": 3
+   "adet": 1
   },
   {
    "kaynak": "z:bsc",
-   "hedef": "lz:30274",
+   "hedef": "z:robinhood",
    "tur": "lz",
    "adet": 1
   },
   {
-   "kaynak": "z:monad",
-   "hedef": "z:ethereum",
-   "tur": "cctp",
-   "adet": 1,
-   "miktar": 100000
-  },
-  {
-   "kaynak": "z:monad",
+   "kaynak": "z:avalanche",
    "hedef": "z:base",
    "tur": "cctp",
-   "adet": 3,
-   "miktar": 11145.4
+   "adet": 1,
+   "miktar": 33992.06
   },
   {
    "kaynak": "z:hyperevm",
    "hedef": "z:arbitrum",
    "tur": "cctp",
    "adet": 2,
-   "miktar": 18.96
+   "miktar": 27.51
   },
   {
    "kaynak": "z:hyperevm",
-   "hedef": "z:monad",
+   "hedef": "z:solana",
+   "tur": "cctp",
+   "adet": 1,
+   "miktar": 5.14
+  },
+  {
+   "kaynak": "z:hyperevm",
+   "hedef": "z:base",
+   "tur": "cctp",
+   "adet": 1,
+   "miktar": 67208.52
+  },
+  {
+   "kaynak": "z:hyperevm",
+   "hedef": "z:bsc",
    "tur": "lz",
    "adet": 1
   }
@@ -644,63 +575,54 @@
   {
    "tur": "akis-sicramasi",
    "kenar": "cctp:z:arc>z:ethereum",
-   "deger": 3299,
-   "medyan": 416.77
+   "deger": 1325.79,
+   "medyan": 425
   },
   {
    "tur": "akis-sicramasi",
-   "kenar": "cctp:z:arc>z:base",
-   "deger": 177.98,
-   "medyan": 51.93
-  },
-  {
-   "tur": "akis-sicramasi",
-   "kenar": "cctp:z:base>z:arc",
-   "deger": 927.61,
-   "medyan": 111.66
-  },
-  {
-   "tur": "akis-sicramasi",
-   "kenar": "cctp:z:base>cctp:27",
-   "deger": 3089.64,
-   "medyan": 965.55
-  },
-  {
-   "tur": "akis-sicramasi",
-   "kenar": "cctp:z:ethereum>cctp:2",
-   "deger": 635474.7,
-   "medyan": 11113.61
-  },
-  {
-   "tur": "akis-sicramasi",
-   "kenar": "cctp:z:ethereum>z:solana",
-   "deger": 250420.05,
-   "medyan": 20178.13
+   "kenar": "cctp:z:base>z:solana",
+   "deger": 100198.25,
+   "medyan": 951.11
   },
   {
    "tur": "akis-sicramasi",
    "kenar": "cctp:z:ethereum>cctp:7",
-   "deger": 299084.35,
+   "deger": 911994.43,
    "medyan": 299.6
   },
   {
    "tur": "akis-sicramasi",
-   "kenar": "cctp:z:monad>z:base",
-   "deger": 11145.4,
-   "medyan": 33.72
+   "kenar": "cctp:z:hyperevm>z:base",
+   "deger": 67208.52,
+   "medyan": 353.47
+  },
+  {
+   "tur": "yeni-ag",
+   "chainId": 8819,
+   "ad": "Bronk Network"
+  },
+  {
+   "tur": "yeni-ag",
+   "chainId": 88881,
+   "ad": "KuSpin Chain"
+  },
+  {
+   "tur": "yeni-ag",
+   "chainId": 88889,
+   "ad": "KuSpin Testnet"
   }
  ],
  "analiz": {
   "sinananKenar": 583,
   "ortalamaMutlakHata": {
-   "son": 14392.3403,
-   "ortalama5": 13659.8127,
-   "ema03": 13427.8391
+   "son": 14356.3337,
+   "ortalama5": 13613.8053,
+   "ema03": 13393.8087
   },
   "enIyiYontem": "ema03"
  },
  "acikVeri": {
-  "evmKayitSayisi": 2952,
+  "evmKayitSayisi": 2955,
   "layerzeroZincir": 189,
   "hatalar": []
  },
